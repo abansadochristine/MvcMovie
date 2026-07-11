@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../MvcMovie.Core/MvcMovie.Core.csproj" />
+  <Project Path="../MvcMovie.Infrastructure/MvcMovie.Infrastructure.csproj" />
+  <Project Path="MvcMovie/MvcMovie.csproj" />
+</Solution>
